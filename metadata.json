@@ -1,0 +1,7 @@
+{
+  "name": "SERVIZO user_app",
+  "description": "A Zomato-style home services application connecting users with professionals like electricians, plumbers, and cleaners.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
